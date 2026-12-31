@@ -16,4 +16,4 @@ This product analyzes years of data for EmporiUm, a virtural bookstore, to ident
  - GitHub
 
 # 10min Presentation Video
-(<video controls src="10min_Capstone_3.mp4" title="Title"></video>)
+(https://docs.google.com/videos/d/1ZcE3BL5ZveyAIUAaJ4Mb8q37qKyYCsWE8B3vQU7nSqk/play?usp=sharing)
